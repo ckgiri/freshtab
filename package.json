@@ -1,0 +1,49 @@
+{
+  "name": "freshtab",
+  "version": "1.0.0",
+  "description": "Reload old browser tabs after a deploy, without losing what the user typed.",
+  "type": "module",
+  "exports": {
+    ".": {
+      "types": "./index.d.ts",
+      "default": "./index.js"
+    }
+  },
+  "types": "./index.d.ts",
+  "files": [
+    "index.js",
+    "index.d.ts"
+  ],
+  "sideEffects": false,
+  "scripts": {
+    "test": "node --test",
+    "prepublishOnly": "node --test"
+  },
+  "keywords": [
+    "chunkloaderror",
+    "chunk-load-error",
+    "new-version",
+    "deploy",
+    "version-check",
+    "reload",
+    "stale",
+    "cache-busting",
+    "spa",
+    "react",
+    "nextjs",
+    "vite"
+  ],
+  "author": "CK Giri (https://github.com/ckgiri)",
+  "homepage": "https://github.com/ckgiri/freshtab#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ckgiri/freshtab.git"
+  },
+  "bugs": {
+    "url": "https://github.com/ckgiri/freshtab/issues"
+  },
+  "license": "MIT",
+  "devDependencies": {
+    "playwright-core": "^1.66.1"
+  }
+}
